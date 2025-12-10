@@ -1,0 +1,157 @@
+.intro-text {
+  font-family:'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
+  font-size: 55px;
+  font-weight: 600;
+  line-height: 2;
+  color: #0E1226;
+  margin: 10;
+  padding: 0;
+  text-align: left;
+  position: relative;
+  top: 10%;
+}
+
+.highlight {
+  color: #e83e3b;
+}
+
+.underline {
+  border-bottom: 3px solid #000000;
+  padding-bottom: 2px;
+}
+
+img {
+  width: 200px;
+  height: 200px;
+  border-radius: 45%;
+  object-fit: fill;
+  position: absolute;
+  right: 8%;
+  top: 15%;
+}
+
+.section-divider {
+  border: none;
+  height: 1px;
+  background-color: #d1d5db;
+  margin: 3rem 0;
+  opacity: 0.5;
+}
+
+ul {
+  margin: 0;
+  padding: 0 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.achievements,.projects-section {
+  font-family:'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 1rem;
+  padding-left: 50px;
+  transition: ease 0.3s;
+  padding: 30px;
+}
+
+ul li {
+  list-style: none;
+  background: #ffffff;
+  padding: 50px 30px;
+  border-radius: 14px;
+  border-left: 5px solid #e83e3b;
+  font-size: 17px;
+  font-weight: 500;
+  color: #1e293b;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+  font-family:'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
+}
+
+ul li:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 28px rgba(232, 62, 59, 0.25);
+  background: linear-gradient(135deg, #fff5f5, #ffffff);
+  border-left-width: 8px;
+  cursor: pointer;
+}
+
+
+.projects-section:hover,.achievements:hover {
+  transform: translateY(-8px);
+  color: #e83e3b;
+  cursor: pointer;
+
+}
+@media (max-width: 1024px) {
+  .intro-text {
+    font-size: 2.8rem;
+    top: 5%;
+  }
+
+  img {
+    width: 160px;
+    height: 160px;
+    right: 5%;
+    top: 12%;
+  }
+
+  ul {
+    padding: 0 30px;
+  }
+
+  .achievements,
+  .projects-section {
+    padding: 20px 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .intro-text {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-top: 20px;
+    top: 0;
+  }
+
+  img {
+    position: relative;
+    display: block;
+    margin: 20px auto 0 auto;
+    right: 0;
+    top: 0;
+  }
+
+  ul {
+    padding: 0 20px;
+    grid-template-columns: 1fr;
+  }
+
+  ul li {
+    padding: 30px 20px;
+  }
+
+  .achievements,
+  .projects-section {
+    text-align: center;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .intro-text {
+    font-size: 1.8rem;
+  }
+
+  img {
+    width: 140px;
+    height: 140px;
+  }
+
+  ul {
+    padding: 0 15px;
+  }
+}
